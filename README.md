@@ -314,6 +314,12 @@ with machine-readable output and exit codes, and the same notes for cmd and Powe
   for logs, `lines` with line ranges, `append`/`write`, `replace` with a `--dry-run` diff,
   encoding and line-ending `convert`, `diff`, `format`/`minify`/`validate` for JSON, XML and
   more, CSV ↔ JSON, `base64`, `hash`, `time` and `uuid`.
+- **[superfastcsv](https://github.com/darshan5/superfastcsv)**: a CSV editor that opens files
+  with millions of rows quickly. `superfastcsv-cli` reads and edits CSV files from a script:
+  `headers`, `rows` with `--where "age>=30"` filters and JSON output, `get`, `search`, `stats` and
+  `unique`; in-place edits (`set`, `insert-rows`, `delete-rows`, insert, delete, rename and move
+  columns, `replace`) with `--dry-run`, which keep the file's delimiter, quoting and encoding; and
+  `sort`, `dedupe` and `convert`. Columns can be named by their header.
 
 ## License
 
